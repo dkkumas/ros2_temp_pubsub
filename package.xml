@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>temp_pubsub</name>
+  <version>0.0.1</version>
+  <description>Simple temperature publisher-subscriber</description>
+  <maintainer email="you@example.com">Your Name</maintainer>
+  <license>MIT</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+</package>
